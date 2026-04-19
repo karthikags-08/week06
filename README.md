@@ -1,5 +1,4 @@
 # Blog Management REST API
-
 A comprehensive RESTful API for blog management built with Spring Boot 3.x.
 
 ## 🚀 Features
